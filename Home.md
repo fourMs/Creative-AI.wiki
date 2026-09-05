@@ -1,5 +1,3 @@
-# Creative AI developer wiki
-
 Technical documentation for the [Creative AI](https://fourms.github.io/Creative-AI/) open textbook ([source repository](https://github.com/fourMs/Creative-AI)).
 
 - [[Building the book]]: local server, HTML builds, executed builds, git hooks

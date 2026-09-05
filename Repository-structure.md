@@ -1,5 +1,3 @@
-# Repository structure
-
     book/                       MyST/Jupyter Book sources (one .ipynb per chapter)
     book/myst.yml               Book configuration and table of contents
     book/apps/                  Eleven self-contained browser apps, one folder each

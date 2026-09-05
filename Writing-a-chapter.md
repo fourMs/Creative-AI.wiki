@@ -1,5 +1,3 @@
-# Writing a chapter
-
 Every chapter follows the same template, in this order, and `scripts/check-chapters.py` enforces it:
 
 1. Front matter with the title `N. Title`.

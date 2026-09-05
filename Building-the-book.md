@@ -1,5 +1,3 @@
-# Building the book
-
 ## Dependencies
 
 Install the Python dependencies in a virtual environment:

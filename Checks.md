@@ -1,5 +1,3 @@
-# Checks
-
 Three checks run over the sources, and the last one runs the first two for you:
 
     python scripts/tests/test_scripts.py   # tests for the helper scripts

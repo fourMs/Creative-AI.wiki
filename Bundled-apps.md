@@ -1,5 +1,3 @@
-# Bundled apps
-
 Eleven single-page apps ship with the book. They run in the browser, need no account, and send no data anywhere. Each lives in its own folder under `book/apps/`, and the deploy workflow copies them to `/apps/` on the site.
 
 | App | Chapter | What it shows |
