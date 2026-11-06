@@ -5,19 +5,19 @@ Sixteen single-page apps ship with the book. They run in the browser, need no ac
 | [training-loop](https://fourms.github.io/Creative-AI/apps/training-loop/) | 2 | A tiny model's loss falling step by step as it trains |
 | [next-token-sampler](https://fourms.github.io/Creative-AI/apps/next-token-sampler/) | 2, 4 | Greedy, temperature, and top-p sampling on one distribution |
 | [diffusion-explorer](https://fourms.github.io/Creative-AI/apps/diffusion-explorer/) | 2, 5 | An image dissolving into noise, and the reverse |
-| [evolve](https://fourms.github.io/Creative-AI/apps/evolve/) | 2, 9 | Breeding a drawing by choosing favourites, biomorph style |
+| [evolve](https://fourms.github.io/Creative-AI/apps/evolve/) | 2, 8 | Breeding a drawing by choosing favourites, biomorph style |
 | [energy-estimator](https://fourms.github.io/Creative-AI/apps/energy-estimator/) | 3 | Energy and water per query, with the assumptions exposed |
 | [provenance-inspector](https://fourms.github.io/Creative-AI/apps/provenance-inspector/) | 3 | What metadata a generated file carries, and what it proves |
 | [tokeniser-explorer](https://fourms.github.io/Creative-AI/apps/tokeniser-explorer/) | 4 | How a sentence splits into tokens, and why Norwegian costs more |
 | [word-vectors](https://fourms.github.io/Creative-AI/apps/word-vectors/) | 4 | How embeddings place related words near each other |
 | [markov-melody](https://fourms.github.io/Creative-AI/apps/markov-melody/) | 6 | A short melody generated from a Markov chain |
-| [agent-loop](https://fourms.github.io/Creative-AI/apps/agent-loop/) | 11 | An agent's plan, act, and observe loop, one call at a time |
-| [rhythm-bot](https://fourms.github.io/Creative-AI/apps/rhythm-bot/) | 12 | A tapped rhythm mapped onto a generative pattern, live |
+| [agent-loop](https://fourms.github.io/Creative-AI/apps/agent-loop/) | 8 | An agent's plan, act, and observe loop, one call at a time |
+| [rhythm-bot](https://fourms.github.io/Creative-AI/apps/rhythm-bot/) | 10 | A tapped rhythm mapped onto a generative pattern, live |
 | [grid-viewer](https://fourms.github.io/Creative-AI/apps/grid-viewer/) | 5 | A grid of generations that vary one knob at a time, with the settings beside each cell |
-| [frame-consistency](https://fourms.github.io/Creative-AI/apps/frame-consistency/) | 7 | A generated clip stepped through frame by frame, with a difference view beside it |
-| [splat-viewer](https://fourms.github.io/Creative-AI/apps/splat-viewer/) | 8 | A Gaussian splat capture orbited and thinned to show how little geometry is there |
-| [translation-sketchpad](https://fourms.github.io/Creative-AI/apps/translation-sketchpad/) | 10 | A drawn line heard as pitch and loudness, or a sung contour drawn back |
-| [sensor-mapper](https://fourms.github.io/Creative-AI/apps/sensor-mapper/) | 12 | A phone or laptop sensor connected to a sound parameter |
+| [frame-consistency](https://fourms.github.io/Creative-AI/apps/frame-consistency/) | 5 | A generated clip stepped through frame by frame, with a difference view beside it |
+| [splat-viewer](https://fourms.github.io/Creative-AI/apps/splat-viewer/) | 7 | A Gaussian splat capture orbited and thinned to show how little geometry is there |
+| [translation-sketchpad](https://fourms.github.io/Creative-AI/apps/translation-sketchpad/) | 9 | A drawn line heard as pitch and loudness, or a sung contour drawn back |
+| [sensor-mapper](https://fourms.github.io/Creative-AI/apps/sensor-mapper/) | 10 | A phone or laptop sensor connected to a sound parameter |
 
 ## Conventions
 

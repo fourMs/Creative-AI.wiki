@@ -7,7 +7,7 @@ Every chapter follows the same template, in this order, and `scripts/check-chapt
 5. `## A critical look: …` with the claim, the evidence, the method, and the limits as line-start bold labels.
 6. Chapter summary (a tip admonition), five Questions, `:::{seealso} Further reading` with a cite key and a visible link per item, and `:::{tip} Explore interactively` with the app links.
 
-Draft a chapter in Markdown and convert it with the converter, which makes one cell per `## ` heading and turns ```` ```{code-cell} python ```` fences into code cells:
+Draft a chapter in Markdown and convert it with the converter, which makes one cell per `## ` heading and turns ```` ```{code-cell} python ```` fences into code cells tagged `hide-input` (a `:tags:` line directly under the fence replaces the default):
 
     python scripts/md2nb.py draft.md book/chapter.ipynb
 
