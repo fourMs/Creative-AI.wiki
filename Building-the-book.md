@@ -44,3 +44,7 @@ To push without the check (for example a work-in-progress branch):
 ## Deployment
 
 Every push to `main` triggers `.github/workflows/deploy.yml`, which runs the checkers, builds the book with executed notebooks, copies the apps, and publishes the result to GitHub Pages at https://fourms.github.io/Creative-AI/.
+
+## Pinned versions
+
+The theme is pinned in `book/myst.yml` (`site.template`) to the release that matches the pinned mystmd in `requirements.txt` and the workflows: myst-to-react 1.4.1 with mystmd 1.6.0. An unpinned theme is fetched from its main branch on every build, and when it moves ahead of mystmd the build hangs instead of failing. Upgrade mystmd and the theme together, test locally with a fresh template fetch (`rm -rf book/_build/templates`), then change both pins in one commit.

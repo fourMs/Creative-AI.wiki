@@ -10,7 +10,7 @@ Three checks run over the sources, and the last one runs the first two for you:
 
 ## Style checker
 
-`scripts/check-style.py` checks the prose against the course style guide: contractions, bold inside sentences, banned paragraph openers, sentences over forty words, em dashes in running prose, first-person singular, exclamation marks, the retired word "audiovisual", and the lecturer's "we" (reported for human judgement only).
+`scripts/check-style.py` checks the prose against the course style guide: contractions, bold inside sentences, banned paragraph openers, sentences over forty words, em dashes in running prose, first-person singular, exclamation marks, the retired word "audiovisual", promises that a later or earlier passage will deliver ("later in this chapter", "as we will see"), and the lecturer's "we" (reported for human judgement only).
 
     python scripts/check-style.py                    # whole book, report only
     python scripts/check-style.py --strict           # exit 1 on any hit except the "we" report
@@ -23,9 +23,12 @@ It exempts quoted and italic text, table cells, directive option lines and code 
 `scripts/book_metrics.py` prints words, reading time, sentence length, LIX, Flesch, citations, figures, exercises, apps, dropdowns, questions, and glossary coverage per chapter, and lists the glossary terms no chapter uses. With `--core` it measures only the main-flow prose, without dropdowns, exercises, summaries, question lists and reading boxes; every section should read at LIX 50 or below in that view. The script is a copy of the one in the Sensing Sound and Music repository, adapted to this book's chapter list.
 
     python scripts/book_metrics.py --core
+    python scripts/book_metrics.py --check           # exit 1 on a missing caption or an unused glossary term
+
+Citations are counted in both syntaxes, `[@Key]` and the cite role. A figure is a code cell that draws with matplotlib, or an image or mermaid directive; the committed notebooks carry no outputs, so the count reads the source. Glossary headwords are searched for in the full text of the chapters and in the tools and exposition pages, also under `--core`. With `--check` the script fails when a figure cell is not followed by an italic `*Figure:` caption or when a headword is used nowhere, and the deploy workflow and the pre-push script both run it.
 
 ## Workflows
 
-- Deploy Jupyter Book: runs both checkers, builds with executed notebooks, copies the apps, publishes to GitHub Pages.
+- Deploy Jupyter Book: runs on every push to main and every Monday morning, so that drift in the toolchain shows within a week. Runs the checkers, builds with executed notebooks, copies the apps, publishes to GitHub Pages.
 - Link check: exports the notebooks' Markdown cells and runs markdown-link-check over the pages, the notebooks, and the bibliography URLs. Can be started by hand from the Actions tab.
 - Accessibility check: runs pa11y over the built site and the apps. Can be started by hand.
