@@ -1,4 +1,4 @@
-Sixteen single-page apps ship with the book. They run in the browser, need no account, and send no data anywhere. Each lives in its own folder under `book/apps/`, and the deploy workflow copies them to `/apps/` on the site.
+Seventeen single-page apps ship with the book. They run in the browser, need no account, and send no data anywhere. Each lives in its own folder under `book/apps/`, and the deploy workflow copies them to `/apps/` on the site.
 
 | App | Chapter | What it shows |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ Sixteen single-page apps ship with the book. They run in the browser, need no ac
 | [splat-viewer](https://fourms.github.io/Creative-AI/apps/splat-viewer/) | 7 | A Gaussian splat capture orbited and thinned to show how little geometry is there |
 | [translation-sketchpad](https://fourms.github.io/Creative-AI/apps/translation-sketchpad/) | 9 | A drawn line heard as pitch and loudness, or a sung contour drawn back |
 | [sensor-mapper](https://fourms.github.io/Creative-AI/apps/sensor-mapper/) | 10 | A phone or laptop sensor connected to a sound parameter |
+| [example-mapper](https://fourms.github.io/Creative-AI/apps/example-mapper/) | 10 | A mapping from position to sound, trained from a handful of the user's own examples by nearest neighbours |
 
 ## Conventions
 
