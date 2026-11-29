@@ -3,8 +3,8 @@ Every chapter follows the same template, in this order, and `scripts/check-chapt
 1. Front matter with the title `N. Title`.
 2. An opening that names the week's data type and AI strategy and links the grid, `intro.ipynb#the-grid`, and that names the chapter's layer or layers (data, model, interface, practice, culture) and links `intro.ipynb#five-layers`.
 3. Prose sections, with `:::{note} Dig deeper` notes for optional depth, and one `:::{admonition} Research spotlight` (class `spotlight`) on a RITMO, fourMs or MishMash project, placed before the lab. The book is standalone: it does not refer students to other courses, and the sibling courses at the department are named only in the course administration documents.
-4. `## This week's strategy: <name>`, with the anchor `(strategy)=` on the line above the heading, anywhere before the threads section.
-5. `## Threads: authorship, ethics and cost`, with the anchor `(threads)=` on the line above the heading, as the last section before the lab.
+4. `## This week's strategy: <name>`, with the anchor `(<chapter>-strategy)=` on the line above the heading, anywhere before the threads section.
+5. `## Threads: authorship, ethics and cost`, with the anchor `(<chapter>-threads)=` on the line above the heading, as the last section before the lab.
 6. `## This week's lab: Explore, Reflect, Create` with `### Explore (about 30 min)`, `### Reflect (about 15 min)`, `### Create (about 45 min)`.
 7. `## A critical look: …` with the claim, the evidence, the method, and the limits as line-start bold labels.
 8. Chapter summary (a tip admonition), five Questions, `:::{seealso} Further reading` with a cite key and a visible link per item, and `:::{tip} Explore interactively` with the app links.
@@ -27,11 +27,11 @@ The rest of the chapter carries the two sections through:
 - The chapter summary names the data type, the strategy, and one sentence per thread.
 - Milestone callouts (an assignment that starts or is due) follow the table under Assessment in the overview. Dates are not written in the book; the course calendar holds them.
 
-Cross-references between chapters use the anchors `<chapter>.ipynb#strategy` and `<chapter>.ipynb#threads`, which exist in all ten chapters.
+Cross-references between chapters use the anchors `<chapter>.ipynb#<chapter>-strategy` and `<chapter>.ipynb#<chapter>-threads`, where `<chapter>` is the file name without its ending, for example `sound.ipynb#sound-strategy`. Labels are book-wide, so a label may appear in one file only; the chapter checker fails on a duplicate and on a link whose label is not in the file it names.
 
 ## Drafting and converting
 
-Draft a chapter in Markdown and convert it with the converter, which makes one cell per `## ` heading, keeps a label line such as `(strategy)=` with the heading it names, and turns ```` ```{code-cell} python ```` fences into code cells tagged `hide-input` (a `:tags:` line directly under the fence replaces the default):
+Draft a chapter in Markdown and convert it with the converter, which makes one cell per `## ` heading, keeps a label line such as `(<chapter>-strategy)=` with the heading it names, and turns ```` ```{code-cell} python ```` fences into code cells tagged `hide-input` (a `:tags:` line directly under the fence replaces the default):
 
     python scripts/md2nb.py draft.md book/chapter.ipynb
 
