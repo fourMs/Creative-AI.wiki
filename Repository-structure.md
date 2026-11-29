@@ -1,6 +1,9 @@
     book/                       MyST/Jupyter Book sources (one .ipynb per chapter)
+    book/intro.ipynb            The overview, with the grid of data types and AI strategies
+    book/<chapter>.ipynb        Ten weekly chapters: introduction, how-it-works, language, images, sound, video, spatial, code, multimodal, body
+    book/tips-and-tricks.ipynb, tools.md, exposition.md, glossary.md   Pages outside the weekly rhythm
     book/myst.yml               Book configuration and table of contents
-    book/apps/                  Sixteen self-contained browser apps, one folder each
+    book/apps/                  Seventeen self-contained browser apps, one folder each
     book/templates/             Student templates (practice log, exposition outline)
     book/figures/<chapter>/     Figures, one folder per chapter
     book/_static/               Static assets

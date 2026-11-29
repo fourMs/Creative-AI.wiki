@@ -6,7 +6,7 @@ Three checks run over the sources, and the last one runs the first two for you:
 
 ## Chapter checker
 
-`scripts/check-chapters.py` reads the table of contents and checks every chapter for the template order (opening, prose, lab, critical look, summary, questions, further reading, apps), that every `[@Key]` citation exists in `book/references.bib`, and that every figure path resolves. Pass `--book` to point it at another book directory.
+`scripts/check-chapters.py` reads the table of contents and checks every weekly chapter for the template order (opening, prose, the strategy section, the threads section, lab, critical look, summary, questions, further reading, apps), that a Research spotlight comes before the lab, that every `[@Key]` citation exists in `book/references.bib`, and that every figure path resolves. Pass `--book` to point it at another book directory.
 
 ## Style checker
 
@@ -20,7 +20,7 @@ The first-person rule is switched off in one place, the signed author's note in 
 
 ## Metrics
 
-`scripts/book_metrics.py` prints words, reading time, sentence length, LIX, Flesch, citations, figures, exercises, apps, dropdowns, questions, and glossary coverage per chapter, and lists the glossary terms no chapter uses. With `--core` it measures only the main-flow prose, without dropdowns, exercises, summaries, question lists and reading boxes; every section should read at LIX 50 or below in that view. The script is a copy of the one in the Sensing Sound and Music repository, adapted to this book's chapter list.
+`scripts/book_metrics.py` prints words, reading time, sentence length, LIX, Flesch, citations, figures, exercises, apps, dropdowns, questions, and glossary coverage per chapter, and lists the glossary terms no chapter uses. With `--core` it measures only the main-flow prose, without dropdowns, exercises, summaries, question lists and reading boxes; every section should read at LIX 50 or below in that view. The script is a copy of the one in the Sensing Sound and Music repository, adapted to this book's chapter list: the overview, the ten weekly chapters in the order of `book/myst.yml`, and the tips and tricks page.
 
     python scripts/book_metrics.py --core
     python scripts/book_metrics.py --check           # exit 1 on a missing caption or an unused glossary term
