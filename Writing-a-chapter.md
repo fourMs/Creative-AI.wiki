@@ -1,31 +1,32 @@
-Every chapter follows the same template, in this order, and `scripts/check-chapters.py` enforces it:
+The book is separate from the teaching: it should read well for someone who does not take the course. Tasks, assignments, labs and the exam live in Canvas, not in the book. A chapter keeps a quiet spine, and only its closing parts are fixed.
 
-1. Front matter with the title `N. Title`.
-2. An opening that names the week's data type and AI strategy and links the grid, `intro.ipynb#the-grid`, and that names the chapter's layer or layers (data, model, interface, practice, culture) and links `intro.ipynb#five-layers`.
-3. Prose sections, with `:::{note} Dig deeper` notes for optional depth, and one `:::{admonition} Research spotlight` (class `spotlight`) on a RITMO, fourMs or MishMash project, placed before the lab. The book is standalone: it does not refer students to other courses, and the sibling courses at the department are named only in the course administration documents.
-4. `## This week's strategy: <name>`, with the anchor `(<chapter>-strategy)=` on the line above the heading, anywhere before the threads section.
-5. `## Threads: authorship, ethics and cost`, with the anchor `(<chapter>-threads)=` on the line above the heading, as the last section before the lab.
-6. `## This week's lab: Explore, Reflect, Create` with `### Explore (about 30 min)`, `### Reflect (about 15 min)`, `### Create (about 45 min)`.
-7. `## A critical look: …` with the claim, the evidence, the method, and the limits as line-start bold labels.
-8. Chapter summary (a tip admonition), five Questions, `:::{seealso} Further reading` with a cite key and a visible link per item, and `:::{tip} Explore interactively` with the app links.
+## The spine
 
-## The grid
+Each chapter pairs one data type with one AI strategy, and the table under `(the-grid)=` in `book/intro.ipynb` holds the ten pairs. Two sections carry the spine, and their wording is free:
 
-Each week pairs one data type with one AI strategy, and the table under `(the-grid)=` in `book/intro.ipynb` holds the ten pairs, the thread case of each week, and its lab. The pairing is a teaching simplification, and the final piece of the portfolio must use at least two data types and at least two strategies, so the grid is also the menu students choose from. A chapter's title, opening, strategy section, threads section, lab, and summary all follow its row.
+- `## This week's strategy: <name>`, with the anchor `(<chapter>-strategy)=` on the line above the heading. It says what the strategy is in plain words, with one figure or one bundled app, and what it can and cannot do.
+- `## Some reflections`, with the anchor `(<chapter>-threads)=` on the line above the heading, and the sub-headings `### Authorship`, `### Ethics` and `### Cost` where the chapter has something specific to say about them.
 
-## The strategy section
+A chapter opens with one short paragraph that starts from something concrete and ends by saying what the chapter does. It does not name the grid or the five layers.
 
-The section says what the strategy is in plain words, with one figure or one bundled app. It says what the strategy is good at and what it cannot do, and how big and how hungry it is compared with the strategy of the week before. Its closing paragraph starts with the line-start label `**Elsewhere.**` and says in two or three sentences where the same strategy is used on other data types. Where the chapter already explains the strategy, the section is built from that material and not written beside it.
+## The closing parts
 
-## The threads section
+In this order, and `scripts/check-chapters.py` checks them:
 
-The section has three paragraphs with the line-start labels `**Authorship.**`, `**Ethics.**` and `**Cost.**`, each of 80 to 150 words and each about the week's data type and strategy, using the thread case in the grid. The cost paragraph names what the students measure or estimate in the lab and write in their log (time, price, energy with the [energy estimator](https://fourms.github.io/Creative-AI/apps/energy-estimator/), model size), and compares it with the week before. Where a longer section of the chapter already covers a thread, the paragraph summarises it and links to it. The frame for the three threads is `introduction.ipynb#three-threads`.
+1. One `:::{admonition} Research spotlight` (class `spotlight`) on a RITMO, fourMs or MishMash project, anywhere in the chapter.
+2. `## A critical look: …` with the claim, the evidence, the method, and the limits as line-start bold labels.
+3. A chapter summary (a tip admonition) of 90 to 130 words; the checker fails above 150.
+4. Exactly five Questions. They are exemplary and need not cover the whole chapter.
+5. `:::{seealso} Further reading` with a cite key and a visible link per item.
+6. `:::{tip} Explore interactively` with the app links.
 
-The rest of the chapter carries the two sections through:
+Optional depth goes in `:::{note} Dig deeper` notes. A short try-it step built on one of the book's apps goes in an exercise box, with imperatives and one instruction per sentence:
 
-- The lab's Explore has at least one step that uses the week's strategy by name, Reflect has one prompt from the threads, and the log entry asked for after Create includes one line on cost.
-- The chapter summary names the data type, the strategy, and one sentence per thread.
-- Milestone callouts (an assignment that starts or is due) follow the table under Assessment in the overview. Dates are not written in the book; the course calendar holds them.
+    ```{exercise} A rule-based rhythm partner
+    :label: exercise-rhythm-bot
+
+    Open the Rhythm-bot app. Tap a rhythm. Listen to the answer.
+    ```
 
 Cross-references between chapters use the anchors `<chapter>.ipynb#<chapter>-strategy` and `<chapter>.ipynb#<chapter>-threads`, where `<chapter>` is the file name without its ending, for example `sound.ipynb#sound-strategy`. Labels are book-wide, so a label may appear in one file only; the chapter checker fails on a duplicate and on a link whose label is not in the file it names.
 

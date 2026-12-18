@@ -6,7 +6,7 @@ Three checks run over the sources, and the last one runs the first two for you:
 
 ## Chapter checker
 
-`scripts/check-chapters.py` reads the table of contents and checks every weekly chapter for the template order (opening, prose, the strategy section, the threads section, lab, critical look, summary, questions, further reading, apps), that a Research spotlight comes before the lab, that every `[@Key]` citation exists in `book/references.bib`, and that every figure path resolves. Pass `--book` to point it at another book directory.
+`scripts/check-chapters.py` reads the table of contents and checks every weekly chapter for its closing parts in order (critical look, summary, questions, further reading, apps), for a Research spotlight, for exactly five questions and a summary of at most 150 words, and that no lab section is in the book (tasks and assignments live in Canvas). It also checks that every `[@Key]` citation exists in `book/references.bib`, and that every figure path resolves. Pass `--book` to point it at another book directory.
 
 ## Style checker
 
